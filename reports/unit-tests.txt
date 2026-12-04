@@ -1,0 +1,11 @@
+test_approval_and_retry_move_water_once (test_desk.DeskTests.test_approval_and_retry_move_water_once) ... ok
+test_approval_rechecks_balance (test_desk.DeskTests.test_approval_rechecks_balance) ... ok
+test_bookings_only_offer_the_reservation_rule (test_desk.DeskTests.test_bookings_only_offer_the_reservation_rule) ... ok
+test_emergency_reserve_means_ration_policy (test_desk.DeskTests.test_emergency_reserve_means_ration_policy) ... ok
+test_privacy_precedes_model_call (test_desk.DeskTests.test_privacy_precedes_model_call) ... ok
+test_unknown_handbook_request_does_not_offer_irrelevant_topics (test_desk.DeskTests.test_unknown_handbook_request_does_not_offer_irrelevant_topics) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.139s
+
+OK

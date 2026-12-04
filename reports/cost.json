@@ -1,0 +1,31 @@
+{
+  "source": "reports/eval.json",
+  "local_usd_per_request": 0,
+  "average_input_tokens": 564.0666666666667,
+  "average_output_tokens": 40.8,
+  "average_seconds": 19.7982658,
+  "average_model_calls": 1.7333333333333334,
+  "cloud_price": {
+    "model": "GPT-5 mini",
+    "price_checked": "2026-12-03",
+    "input_usd_per_million": 0.25,
+    "output_usd_per_million": 2.0,
+    "url": "https://developers.openai.com/api/docs/models/gpt-5-mini"
+  },
+  "cloud_usd_per_request": 0.00022261666666666667,
+  "cloud_usd_per_1000": 0.22261666666666666,
+  "worst_case": {
+    "token_budget": 12000,
+    "context_per_call": 3072,
+    "turns": 5,
+    "output_per_call": 120,
+    "output_tokens": 600,
+    "model_wait_seconds": 250,
+    "cloud_usd_per_request_upper_bound": 0.00405
+  },
+  "saving_estimate": {
+    "repeated_sentence_bytes": 100,
+    "estimated_input_tokens_per_request": 43,
+    "cloud_usd_per_1000": 0.010750000000000001
+  }
+}
